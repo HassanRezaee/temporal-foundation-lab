@@ -1,0 +1,9 @@
+{
+  "context": 336, "horizon": 48, "season": 336, "patch": 24,
+  "width": 16, "heads": 2, "layers": 1, "dropout": 0.0,
+  "mask_ratio": 0.4, "source_train_fraction": 0.75, "source_stride": 64,
+  "target_train_fraction": 0.6666666666666666, "target_val_fraction": 0.16666666666666666,
+  "train_stride": 48, "eval_stride": 48, "label_fractions": [0.25], "seeds": [17],
+  "batch_size": 32, "pretrain_epochs": 2, "forecast_epochs": 2,
+  "pretrain_lr": 0.001, "forecast_lr": 0.001, "weight_decay": 0.0001, "threads": 1
+}

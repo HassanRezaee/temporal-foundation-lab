@@ -1,0 +1,26 @@
+series,model,seed,windows,masked_mse
+MSFT log return,visible_mean,-1,71,1.0272163152694702
+MSFT log return,linear_interpolation,-1,71,1.7235091699295768
+MSFT log range,visible_mean,-1,71,1.0497002601623535
+MSFT log range,linear_interpolation,-1,71,1.3428653286674908
+MSFT log volume,visible_mean,-1,71,1.0540070533752441
+MSFT log volume,linear_interpolation,-1,71,1.4295413180645535
+Mauna Loa CO2,visible_mean,-1,27,1.3692587614059448
+Mauna Loa CO2,linear_interpolation,-1,27,0.4311023120150058
+Monthly sunspots,visible_mean,-1,47,1.198928713798523
+Monthly sunspots,linear_interpolation,-1,47,0.3151516998345551
+MSFT log return,masked_encoder,17,71,1.0283923484909703
+MSFT log range,masked_encoder,17,71,1.048191465122599
+MSFT log volume,masked_encoder,17,71,1.0597927587133058
+Mauna Loa CO2,masked_encoder,17,27,0.5516663464131178
+Monthly sunspots,masked_encoder,17,47,1.1959252287732793
+MSFT log return,masked_encoder,29,71,1.0328530341806546
+MSFT log range,masked_encoder,29,71,1.0454988026283156
+MSFT log volume,masked_encoder,29,71,1.0628003167434477
+Mauna Loa CO2,masked_encoder,29,27,0.5315714114242129
+Monthly sunspots,masked_encoder,29,47,1.24438372698236
+MSFT log return,masked_encoder,43,71,1.0280573661898222
+MSFT log range,masked_encoder,43,71,1.0545488134236403
+MSFT log volume,masked_encoder,43,71,1.0623786575357679
+Mauna Loa CO2,masked_encoder,43,27,0.5631311304039426
+Monthly sunspots,masked_encoder,43,47,1.1733793083657609

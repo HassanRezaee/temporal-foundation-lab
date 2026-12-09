@@ -1,0 +1,116 @@
+{
+  "dataset": "Taylor electricity demand",
+  "target_unit": "MW",
+  "target_source": "Taylor (2003), pmdarima.load_taylor",
+  "target_sha256": "638cedc0bf08c2020036e69ed63c0f9477b6e33e6782958d8f62969584bfbfc9",
+  "target_observations": 4032,
+  "source_series": [
+    {
+      "series": "MSFT log return",
+      "source": "Kaggle Huge Stock Market Dataset, MSFT subset (pmdarima.load_msft)",
+      "unit": "log return",
+      "observations": 3593,
+      "first": "1986-03-14 00:00:00",
+      "last": "2000-06-02 00:00:00",
+      "sha256": "9848fa3f3e5e40a7cb822ad2963b889b849590ab20686be63de82cd91e9de017",
+      "train_end_exclusive": "1996-11-06 00:00:00",
+      "train_windows": 295,
+      "val_windows": 71
+    },
+    {
+      "series": "MSFT log range",
+      "source": "Kaggle Huge Stock Market Dataset, MSFT subset (pmdarima.load_msft)",
+      "unit": "log(high/low)",
+      "observations": 3594,
+      "first": "1986-03-13 00:00:00",
+      "last": "2000-06-02 00:00:00",
+      "sha256": "8af3db173abc2bc41e9ded6b3431d12736c3802c297bbd7c68e134ea6eff7a60",
+      "train_end_exclusive": "1996-11-06 00:00:00",
+      "train_windows": 295,
+      "val_windows": 71
+    },
+    {
+      "series": "MSFT log volume",
+      "source": "Kaggle Huge Stock Market Dataset, MSFT subset (pmdarima.load_msft)",
+      "unit": "log(1+volume)",
+      "observations": 3594,
+      "first": "1986-03-13 00:00:00",
+      "last": "2000-06-02 00:00:00",
+      "sha256": "adce57b6b55b79c7ff31a3bd87f2fd4f0e57f0ec30d12420dc6cb41175f121e7",
+      "train_end_exclusive": "1996-11-06 00:00:00",
+      "train_windows": 295,
+      "val_windows": 71
+    },
+    {
+      "series": "Mauna Loa CO2",
+      "source": "statsmodels Mauna Loa weekly CO2",
+      "unit": "ppm",
+      "observations": 2202,
+      "first": "1958-03-29 00:00:00",
+      "last": "2000-06-03 00:00:00",
+      "sha256": "49ed8e5a714780a131c4351e8924b83e5947a5192be86a2511947002c2cf9e5d",
+      "train_end_exclusive": "1989-11-18 00:00:00",
+      "train_windows": 165,
+      "val_windows": 27
+    },
+    {
+      "series": "Monthly sunspots",
+      "source": "pmdarima.load_sunspots",
+      "unit": "sunspot number",
+      "observations": 2820,
+      "first": "1749-01-01 00:00:00",
+      "last": "1983-12-01 00:00:00",
+      "sha256": "9299bc7237c38dd35e17fbbe503b3fcd413e9a32856e59d7f67401a19a3d42eb",
+      "train_end_exclusive": "1925-04-01 00:00:00",
+      "train_windows": 223,
+      "val_windows": 47
+    }
+  ],
+  "source_windows_train": 1273,
+  "source_windows_val": 287,
+  "source_observations": 15803,
+  "splits": [
+    {
+      "name": "train",
+      "start": "2000-06-05 00:00:00",
+      "end_inclusive": "2000-07-30 23:30:00",
+      "index_start": 0,
+      "index_end_exclusive": 2688,
+      "windows": 577
+    },
+    {
+      "name": "validation",
+      "start": "2000-07-31 00:00:00",
+      "end_inclusive": "2000-08-13 23:30:00",
+      "index_start": 2688,
+      "index_end_exclusive": 3360,
+      "windows": 14
+    },
+    {
+      "name": "test",
+      "start": "2000-08-14 00:00:00",
+      "end_inclusive": "2000-08-27 23:30:00",
+      "index_start": 3360,
+      "index_end_exclusive": 4032,
+      "windows": 14
+    }
+  ],
+  "mase_scale": 529.4315476190476,
+  "pretraining_target_overlap": false,
+  "device": "cpu",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pmdarima": "2.1.1",
+    "statsmodels": "0.14.6",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "elapsed_seconds": 67.01864486500017,
+  "completed_fits": 72,
+  "neural_fits": 36,
+  "prediction_rows": 48384
+}
